@@ -1,5 +1,8 @@
 # Newest first. `date` is YYYY/MM/DD (or YYYY/MM when the exact day is unknown);
 # `text` / `text_zh` may contain HTML.
+- date: "2026/12/10"
+  text: 'Released <a href="https://github.com/jimmylihui/MinCPSD">MinCPSD</a>, which distills a black-box reasoning model into a small thinking model using only short diagnostic guidance.'
+  text_zh: '发布 <a href="https://github.com/jimmylihui/MinCPSD">MinCPSD</a>：只用简短的诊断式提示，把黑盒推理模型蒸馏到会思考的小模型。'
 - date: "2026/10/26"
   text: 'Released the preprint <a href="https://arxiv.org/abs/2610.35844">Bodyseismography (BSG): Theoretical Foundation and Numerical Modeling</a>.'
   text_zh: '发布预印本 <a href="https://arxiv.org/abs/2610.35844">Bodyseismography (BSG): Theoretical Foundation and Numerical Modeling</a>。'

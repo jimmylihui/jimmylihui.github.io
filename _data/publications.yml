@@ -16,8 +16,22 @@ themes:
     blurb: "Contactless and smart-home sensing for health monitoring and human activity modeling."
     title_zh: "普适健康与环境感知"
     blurb_zh: "面向健康监测与人体活动建模的非接触式感知与智能家居感知。"
+  - id: reasoning
+    title: "Reasoning Model Distillation"
+    blurb: "Teaching small thinking models to solve problems they fail on, using only text feedback from a stronger black-box model."
+    title_zh: "推理模型蒸馏"
+    blurb_zh: "只借助更强黑盒模型给出的文字反馈，让会思考的小模型学会解决原本做不出的题目。"
 
 papers:
+  - theme: reasoning
+    title: "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation"
+    authors: "<b>Jiahui Li</b>*, Chenxu Zhang*, Jin Lu, Fei Dou"
+    venue: "Preprint 2026"
+    image: images/papers/thumbs/mincpsd.png
+    url: https://github.com/jimmylihui/MinCPSD
+    links:
+      - { name: code, url: "https://github.com/jimmylihui/MinCPSD" }
+
   - theme: signal
     title: "DeepArrhythmia: Segment-Contextualized ECG Arrhythmia Classification via Selective Evidence Acquisition"
     authors: "<b>Jiahui Li</b>, Ruili Fang, Zishuai Liu, Wenzhan Song, Jin Lu, Fei Dou†"
