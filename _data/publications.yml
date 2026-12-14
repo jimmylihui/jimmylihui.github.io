@@ -25,11 +25,12 @@ themes:
 papers:
   - theme: reasoning
     title: "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation"
-    authors: "<b>Jiahui Li</b>*, Chenxu Zhang*, Jin Lu, Fei Dou"
+    authors: "<b>Jiahui Li</b>*†, Chenxu Zhang*, Jin Lu, Fei Dou"
     venue: "Preprint 2026"
     image: images/papers/thumbs/mincpsd.png
-    url: https://github.com/jimmylihui/MinCPSD
+    url: https://arxiv.org/abs/2612.17933
     links:
+      - { name: pdf, url: "https://arxiv.org/pdf/2612.17933" }
       - { name: code, url: "https://github.com/jimmylihui/MinCPSD" }
 
   - theme: signal
